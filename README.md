@@ -1,16 +1,46 @@
-# React + Vite
+# 📅 Feriados do Mundo (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive global holidays explorer built with React that displays holidays for any country and year with detailed information and statistics.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Multi-Country Selection** — Browse holidays from 15+ countries with flag emojis
+- **Year Range Selection** — View holidays for years from 2 years in the past to 2 years in the future
+- **Monthly Organization** — Holidays grouped and displayed by month for easy scanning
+- **Local & International Names** — Each holiday shows both the local name and English translation
+- **Holiday Classification** — Displays the type of holiday (public, observance, bank, etc.)
+- **Today Indicator** — Automatically highlights if today is a holiday with a "HOJE" badge
+- **Holiday Count** — Shows total number of holidays for the selected country/year
+- **Holiday Statistics** — Displays overview data about holidays
 
-## React Compiler
+## How It Works
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Select a **País** (Country) from the dropdown
+2. Choose a **Ano** (Year) from the available options
+3. Click **Buscar** (Search) to fetch the holidays
+4. View all holidays grouped by month with dates, names, and types
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React** — Component-based UI framework
+- **Vite** — Fast build tool and dev server
+- **CSS** — Grid-based layout for months
+- **JavaScript (ES6+)** — API integration, date formatting, grouping logic
+
+## API
+
+- **Nager.date** — `https://date.nager.at/api/v3/publicholidays/{year}/{country}`
+
+## Error Handling
+
+- Loading state during API request
+- Graceful error message if holidays cannot be found
+- Placeholder message when no selection is made
+
+## Setup - React + Vite
+
+This project is built with React and Vite. For more information about the setup, see the [Vite React documentation](https://vitejs.dev/).
+
+---
+
+**Plan your travels and events with accurate holiday information! 📅✈️**
